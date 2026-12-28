@@ -119,7 +119,8 @@ def parse_fasta_fragments(fasta_path):
                 current_accession = match.group(1) if match else "Unknown"
                 current_seq_lines = []
             else:
-                current_seq_lines.append(line)
+                # Lowercase letters only mark soft-masked regions: they are the same bases
+                current_seq_lines.append(line.upper())
                 
         # Append the last sequence in the file
         if current_accession:

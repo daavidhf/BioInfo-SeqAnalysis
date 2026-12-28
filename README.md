@@ -19,6 +19,10 @@ Individual project for the **High-Performance and Distributed Computing** course
 The example input, `PM_50.fasta`, has 50 DNA sequences. The first 18 nucleotides of each one are compared with the
 first 18 nucleotides of the first sequence, which acts as the reference.
 
+Lowercase letters in the FASTA file mark soft-masked regions, so `a` and `A` count as the same base. The version
+submitted for the course treated them as different: `answers.pdf` and `answers.md` keep the matrix from that version,
+which no longer matches the current output.
+
 ## Running the pipeline
 
 ```bash
