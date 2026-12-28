@@ -13,7 +13,7 @@ Individual project for the **High-Performance and Distributed Computing** course
 |---|---|---|---|
 | 1 | `parse_fasta.py` | Reads the accession and length of each sequence | `sequences.tsv` |
 | 2 | `alignment.py` | Computes the minimum edit distance with dynamic programming, O(n·m) | `distances.tsv` |
-| 3 | `alignment.py` | Traces back through the matrix to write the alignment as an expanded CIGAR string | `alignments.tsv` |
+| 3 | `alignment.py` | Traces back through the matrix to write the alignment as an expanded CIGAR string (`M` match, `X` substitution, `I` insertion, `D` deletion) | `alignments.tsv` |
 | 4 | `cigar_stats.py` | Counts the operations with regular expressions and reports the extreme cases | `cigar_stats.tsv`, `report.txt` |
 
 The example input, `PM_50.fasta`, has 50 DNA sequences. The first 18 nucleotides of each one are compared with the

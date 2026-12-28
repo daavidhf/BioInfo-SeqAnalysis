@@ -12,7 +12,7 @@ Distance: 18
 Matches: 0
 Insertions: 0
 Deletions: 0
-Substitutions: 0
+Substitutions: 18
 
 Sequence with largest number of matches:
 NW_014478584.1

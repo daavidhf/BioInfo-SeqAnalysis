@@ -51,14 +51,14 @@ def get_cigar(pattern, text, dp_matrix):
 
     # Traceback from bottom-right to top-left
     while i > 0 or j > 0:
-        # Check diagonal movement first (match of substitution)
+        # Check diagonal movement first (match or substitution)
         if i > 0 and j > 0:
             cost = 0 if pattern[i-1] == text[j-1] else 1
             if dp_matrix[i][j] == dp_matrix[i-1][j-1] + cost:
                 if cost == 0:
                     cigar_ops.append('M')  # Match
                 else:
-                    cigar_ops.append('S')  # Substitution
+                    cigar_ops.append('X')  # Substitution (X: mismatch in the CIGAR format)
                 i -= 1
                 j -= 1
                 continue
